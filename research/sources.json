@@ -1,0 +1,32 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "reason": "親がGoogle Maps公開名/NAPを別途確認",
+    "csvName": "鐵砲洲 鮨 一行｜八丁堀 鮨 Omakase",
+    "weeklyHours": {
+      "日曜日の営業時間": "12:00-14:00, 18:00-22:30",
+      "月曜日の営業時間": "12:00-14:00, 18:00-22:30",
+      "火曜日の営業時間": "12:00-14:00, 18:00-22:30",
+      "水曜日の営業時間": "12:00-14:00, 18:00-22:30",
+      "木曜日の営業時間": "12:00-14:00, 18:00-22:30",
+      "金曜日の営業時間": "12:00-14:00, 18:00-22:30",
+      "土曜日の営業時間": "12:00-14:00, 18:00-22:30"
+    },
+    "source": "https://www.google.com/maps?cid=2651535567308918501",
+    "method": "Direct public Google Maps verification",
+    "checkedDate": "2026-12-03"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=2651535567308918501",
+    "https://tabelog.com/tokyo/A1302/A130203/13245448/"
+  ],
+  "photoSource": {
+    "folder": "1IujLI0EWp9I4olrdVrJC7aOzQhYZjiS_",
+    "hero": null,
+    "detail": null
+  },
+  "omissions": [
+    "食べログ一般編集ページのため料金・コース名を推定しない。提供Drive素材があるが店内撮影/SNS不可に配慮し本サイトは写真掲載なし。"
+  ]
+}
